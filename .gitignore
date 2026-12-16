@@ -1,22 +1,15 @@
-# Python virtual environment
+# Exclude virtual environments
 .venv/
 venv/
-venv3/
-.venv3/
-env/
-venv3/
 
-# CocoIndex local runtime state
+# Exclude CocoIndex runtime state
 cocoindex.db
 .env
 
-# Python
+# Exclude Python cache
 __pycache__/
 *.pyc
 *.pyo
-*.egg-info/
-dist/
-build/
 
-# Logs
+# Exclude logs
 *.log
