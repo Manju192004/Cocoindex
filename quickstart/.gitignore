@@ -1,0 +1,22 @@
+# Python virtual environment
+.venv/
+venv/
+venv3/
+.venv3/
+env/
+venv3/
+
+# CocoIndex local runtime state
+cocoindex.db
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Logs
+*.log
